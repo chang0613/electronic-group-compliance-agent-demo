@@ -1,0 +1,33 @@
+<svg width="520" height="280" viewBox="0 0 520 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="24" x2="480" y2="248" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E56B4"/>
+      <stop offset="1" stop-color="#173F87"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="202" y1="78" x2="202" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9EEFF"/>
+      <stop offset="1" stop-color="#6FB3FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(232 170) rotate(90) scale(66 110)">
+      <stop stop-color="#8EFDFF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#8EFDFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="6" y="6" width="508" height="268" rx="34" fill="url(#bg)"/>
+  <text x="258" y="72" text-anchor="middle" fill="white" font-size="52" font-weight="700" font-family="HarmonyOS Sans SC, Microsoft YaHei UI, sans-serif">合规</text>
+  <ellipse cx="232" cy="170" rx="110" ry="66" fill="url(#glow)"/>
+  <path d="M202 84L268 108V154C268 190 243 220 202 236C161 220 136 190 136 154V108L202 84Z" fill="url(#shield)" fill-opacity="0.78" stroke="#E8F5FF" stroke-width="6"/>
+  <path d="M202 101L251 119V151C251 178 233 199 202 212C171 199 153 178 153 151V119L202 101Z" fill="#2A73DB" fill-opacity="0.72"/>
+  <path d="M202 101L251 119V151C251 178 233 199 202 212C171 199 153 178 153 151V119L202 101Z" stroke="#E6F2FF" stroke-opacity="0.45"/>
+  <circle cx="202" cy="156" r="28" fill="white" fill-opacity="0.13" stroke="#D7ECFF" stroke-width="3"/>
+  <circle cx="202" cy="156" r="8" fill="#D9F4FF"/>
+  <path d="M174 156H230M202 128V184M182 136L222 176M222 136L182 176" stroke="#D7F6FF" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="160" cy="160" r="16" fill="#2C84FF" fill-opacity="0.46" stroke="#D9F4FF" stroke-width="2"/>
+  <circle cx="246" cy="160" r="16" fill="#2C84FF" fill-opacity="0.46" stroke="#D9F4FF" stroke-width="2"/>
+  <circle cx="202" cy="124" r="16" fill="#2C84FF" fill-opacity="0.46" stroke="#D9F4FF" stroke-width="2"/>
+  <path d="M160 160L202 156L246 160M202 124L202 156" stroke="#D7F6FF" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="202" y="161" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="700" font-family="HarmonyOS Sans SC, Microsoft YaHei UI, sans-serif">AI</text>
+  <circle cx="308" cy="184" r="42" fill="#FFFFFF" fill-opacity="0.2"/>
+  <circle cx="308" cy="184" r="30" fill="none" stroke="#F0F8FF" stroke-width="12"/>
+  <path d="M332 208L370 244" stroke="#F0F8FF" stroke-width="16" stroke-linecap="round"/>
+</svg>
